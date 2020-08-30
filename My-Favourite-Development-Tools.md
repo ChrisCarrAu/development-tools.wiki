@@ -18,6 +18,8 @@ You can install Fluent Terminal from the Microsoft Store
 ## oh-my-zsh
 A better terminal shell
 
+![](https://cloud.githubusercontent.com/assets/2618447/6316862/70f58fb6-ba03-11e4-82c9-c083bf9a6574.png)
+
 https://blog.nillsf.com/index.php/2020/02/17/setting-up-wsl2-windows-terminal-and-oh-my-zsh/
 
 ```
@@ -58,6 +60,8 @@ plugins=( [plugins...] zsh-syntax-highlighting)
 
 ## UBUNTU Utilities
 ### tree
+![](https://vitux.com/wp-content/uploads/2019/02/word-image-55.png?ezimgfmt=ng:webp/ngcb2)
+
 ```
 brew install tree
 ```
@@ -69,6 +73,8 @@ sudo ln -s /opt/kubectx/kubens /usr/local/bin/kubens
 ```
 
 ### k9s
+![](https://golangexample.com/content/images/2019/02/k9s.jpg)
+https://github.com/derailed/k9s
 
 ### tmux
 Tmux is a Linux application that allows multitasking in a terminal window. It stands for Terminal Multiplexing, and is based around sessions. Users can start a process, switch to a new one, detach from a running process, and reattach to a running process.
