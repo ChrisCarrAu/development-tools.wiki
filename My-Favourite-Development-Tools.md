@@ -8,13 +8,15 @@ These are my favourite development tools together with links.
 https://docs.brew.sh/Homebrew-on-Linux
 
 ## WSL2
-
+https://www.omgubuntu.co.uk/how-to-install-wsl2-on-windows-10
 
 # TOOLS
 
 ## Fluent Terminal
+You can install Fluent Terminal from the Microsoft Store
 
 ## oh-my-zsh
+A better terminal shell
 
 https://blog.nillsf.com/index.php/2020/02/17/setting-up-wsl2-windows-terminal-and-oh-my-zsh/
 
